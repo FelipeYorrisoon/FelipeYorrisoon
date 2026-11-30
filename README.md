@@ -1,40 +1,38 @@
- <img width="900" height="200" alt="Felipe Yorrison — Developer, Security & Firmware" src="https://github.com/user-attachments/assets/5ee51685-20b1-45c6-832c-ffc9fd09c7c5" />
-
 # Felipe Yorrison
 
-**C/C++ Developer | Systems Programming | Security & Firmware**
+**Linux Kernel Development | C | VFS | Filesystems | Storage Systems**
 
-*From code to hardware, building the future.*
+*Exploring Linux internals, filesystem architecture and low-level systems programming.*
 
-I am a developer focused on low-level software, computer systems, firmware and embedded security.
+I am focused on Linux systems programming, kernel internals and filesystem architecture, with an interest in understanding how operating systems manage memory, processes, files, storage and hardware resources.
 
-My interests lie at the intersection of software and hardware — understanding how operating systems, processors, memory, firmware and security mechanisms work together.
+My current technical direction is the Linux kernel, particularly the Virtual Filesystem (VFS) layer, filesystem implementations and storage-related mechanisms.
 
-I work primarily with C/C++ and Linux, developing practical projects while deepening my understanding of system internals, embedded architectures and binary-level security.
+I am developing my skills in C through hands-on projects, Linux source code exploration, systems programming experiments and open-source contributions. My approach is centered on understanding how software interacts with the operating system, from userspace interfaces to kernel-level mechanisms.
 
 ---
 
 ## 🎯 Technical Focus
 
-**Systems Programming**
-- C and modern C++
-- Linux internals and system calls
-- Processes, memory and operating system interfaces
-- Debugging and low-level development
+**Linux Kernel & Systems Programming**
+- C programming
+- Linux kernel architecture
+- System calls and Linux interfaces
+- Operating system internals
+- Memory management fundamentals
 
-**Firmware & Embedded Systems**
-- Microcontrollers and embedded architectures
-- Embedded C/C++
-- GPIO, UART, SPI and I²C
-- RTOS and Embedded Linux
-- Boot firmware and secure boot concepts
+**VFS & Filesystems**
+- Virtual Filesystem (VFS)
+- Inodes, dentries and file structures
+- Pathname resolution
+- Filesystem architecture
+- Storage systems and filesystem operations
 
-**Security Engineering**
-- Reverse engineering
-- Malware and binary analysis
-- Firmware security
-- Vulnerability research
-- Security-oriented systems development
+**Low-Level Engineering**
+- Data structures and memory management
+- Linux source code exploration
+- Debugging and system analysis
+- Hardware and software interaction
 
 ---
 
@@ -44,9 +42,19 @@ I work primarily with C/C++ and Linux, developing practical projects while deepe
 
 A C-based project exploring Linux system interfaces, operating system information and low-level system programming.
 
-**Current focus:** understanding system calls, Linux interfaces, structures and modular C architecture.
+**Current focus:** understanding Linux interfaces, system calls, system structures and modular C architecture.
 
 [View Repository](https://github.com/FelipeYorrisoon/linux-system-explorer)
+
+### Linux From Zero
+
+A long-term learning initiative focused on computer architecture, systems programming, operating system concepts and Linux internals.
+
+[View Repository](https://github.com/FelipeYorrisoon/linux-from-zero)
+
+---
+
+## 🛠️ Other Research & Development
 
 ### Behavior Reconstruction Engine
 
@@ -60,82 +68,47 @@ An open-source framework designed to identify, explain and prioritize potential 
 
 [View Repository](https://github.com/FelipeYorrisoon/TraceGap)
 
----
-
-## 🧪 Security Research
-
-Research focused on understanding software behavior at the binary and execution levels.
-
-Areas of investigation:
-
-- Static and dynamic malware analysis
-- Reverse engineering
-- Behavioral analysis
-- IOC extraction
-- MITRE ATT&CK mapping
-- YARA detection engineering
-- Firmware binary analysis
-
-**Research repositories:**
+### Malware Analysis & Detection Research
 
 - [malware-analysis-writeups](https://github.com/FelipeYorrisoon/malware-analysis-writeups) — Technical malware analysis reports.
 - [yara-rules](https://github.com/FelipeYorrisoon/yara-rules) — Detection rules developed through malware research.
 
 ---
 
-## 🛠️ Technical Toolkit
+## 🧰 Technical Environment
 
-**Languages**
+**Programming:** C | C++ | Python | Java
 
-C · C++ · Python · Assembly (x86/x64) · Java
+**Systems:** Linux | Ubuntu | GCC | GDB | Git | Make
 
-**Systems & Development**
-
-Linux (Ubuntu) · GCC · GDB · Make · Git
-
-**Reverse Engineering & Security**
-
-Ghidra · x64dbg · Volatility · REMnux · FLARE VM
-
-**Embedded & Hardware**
-
-ESP32 · GPIO · UART · SPI · I²C · Microcontroller architectures
+**Research:** Ghidra | Reverse Engineering | Malware Analysis
 
 ---
 
-## 🚧 Current Learning & Development
+## 🚧 Current Learning
 
-Deepening my knowledge of the software-to-hardware stack through practical projects.
-
-| Area | Technical direction |
+| Area | Focus |
 |---|---|
-| Systems Programming | Linux internals, system calls, memory and processes |
-| Computer Architecture | CPU architecture, memory hierarchy and SoC fundamentals |
-| Firmware Engineering | Embedded C/C++, microcontrollers and RTOS |
-| Security Firmware | Secure boot, firmware integrity and signed OTA updates |
-| Reverse Engineering | Binary analysis and firmware investigation |
-
----
-
-## 📌 Other Project
-
-[terminal-hacker-portfolio](https://github.com/FelipeYorrisoon/terminal-hacker-portfolio) — Interactive terminal-style portfolio built with TypeScript.
+| C Programming | Language fundamentals, pointers, structures and memory management |
+| Linux Internals | Kernel architecture and operating system interfaces |
+| VFS | Filesystem abstraction and core VFS structures |
+| Filesystems | Filesystem architecture and implementation |
+| Storage Systems | Storage management and filesystem mechanisms |
+| Computer Architecture | CPU, memory hierarchy and hardware fundamentals |
 
 ---
 
 ## 📫 Contact
 
-Open to junior opportunities in:
+Interested in contributing to open-source projects and growing in Linux systems and kernel development.
 
-- C/C++ Software Development
-- Systems Programming
-- Embedded Software & Firmware Engineering
-- Security Engineering
-- Malware Analysis & Reverse Engineering
+Open to opportunities related to:
+- Linux Systems Programming
+- C Software Development
+- Linux Kernel Development
+- Filesystems and Storage Systems
 
-Interested in remote opportunities and international engineering environments.
-
-**Connect with me:**
+**Connect:**
 
 [LinkedIn](https://www.linkedin.com/in/felipe-yorrison-29b7b7406/) · [X / Twitter](https://x.com/FelipYorrison) · [Website](https://felipeyorrison.carrd.co/)
 
